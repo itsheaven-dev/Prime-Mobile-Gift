@@ -19,7 +19,7 @@
 
 Giveaway page for Prime Mobile, a mobile role-play game project, with prizes up to 10,000 rubles.
 
-Site language: Russian.
+Site language: English.
 
 ## Pages
 

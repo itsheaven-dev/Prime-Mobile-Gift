@@ -9,7 +9,7 @@ window.onload = function() {
 };
 
 
-const text = "Пожалуйста, подождите...";
+const text = "Please wait...";
 const container = document.getElementById("text");
 
 text.split("").forEach((char, index) => {
