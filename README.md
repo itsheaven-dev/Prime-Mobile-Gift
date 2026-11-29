@@ -1,28 +1,15 @@
-<div align="center">
+# Prime Mobile giveaway
 
-# 🎁 PRIME MOBILE — Grand Giveaway Page
+Giveaway page for Prime Mobile, a mobile role-play game project.
 
-  <p>
-    An interactive web application showcasing the grand giveaway campaign for <b>PRIME MOBILE</b>, one of the largest RP projects.
-  </p>
+## Pages
 
-  <p>
-    <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
-    <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-    <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JS" />
-  </p>
+- Single page
 
-</div>
+## Stack
 
----
+HTML, CSS, JavaScript
 
-## 📁 Project Structure
+## Run locally
 
-```text
-PRIME-MOBILE-GIFT-MAIN/
-├── css/             # Stylesheets
-├── img/             # Images and design assets
-├── js/              # JavaScript files logic
-├── favicon.ico      # Site favicon
-├── index.html       # Main HTML document
-└── README.md        # Project documentation
+Static site, no build step. Open `index.html` in a browser.
