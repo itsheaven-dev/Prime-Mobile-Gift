@@ -70,6 +70,39 @@ header::after {
     margin-top: 100px;
 }
 
+/* "GIVEAWAY" label: yellow badge image with real text on top */
+.hero_badge {
+    position: relative;
+    width: 700px;
+    max-width: 100%;
+    container-type: inline-size;
+}
+
+.hero_badge img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.hero_badge_text {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 44.8%;
+    transform: translate(1%, -50%);
+    margin: 0;
+    text-align: center;
+    color: #000;
+    font-family: poppins, roboto, sans-serif;
+    font-weight: 800;
+    font-style: italic;
+    text-transform: uppercase;
+    font-size: 80px;
+    font-size: 11cqw;
+    line-height: 1;
+    letter-spacing: 0.01em;
+}
+
 .hero_title {
     color: #8B8B8C;
     font-family: poppins ,roboto;
@@ -231,6 +264,27 @@ header::after {
 
 .info_button:hover {
     opacity: 100%;
+}
+
+.info_button img {
+    display: block;
+}
+
+.info_button span {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #000;
+    font-family: play;
+    font-weight: 700;
+    font-size: 20px;
+    text-transform: uppercase;
+    letter-spacing: 0.02em;
 }
 
 .info_text {
